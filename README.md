@@ -1,7 +1,7 @@
-# Mechanical Engineering Portfolio – Tomas Puente
+# Hi, I’m Tomas Puente 
 
-Mechanical engineering student with experience in mechanical design, analysis, and hands-on project work.  
-This portfolio highlights selected academic and extracurricular projects demonstrating engineering decision-making, CAD proficiency, and technical documentation.
+Mechanical engineering student with experience in mechanical design, analysis, and hands-on project work. 
+This page serves as an overview of selected academic and extracurricular projects, with detailed engineering documentation available in each project repository.
 
 ---
 
@@ -17,7 +17,7 @@ This portfolio highlights selected academic and extracurricular projects demonst
 [![FE Exam Passed](https://images.credly.com/size/220x220/images/88aef29e-f999-46e1-9103-8c6f41b046fe/image.png)](https://www.credly.com/badges/ea9f6098-3a92-4f11-ba6d-c25612224456)
 - **Engineer in Training (EIT)** – State of California
   - Credential ID: 185749
-  -  Issued: August 2025
+  - Issued: August 2025
 
 ---
 
@@ -33,11 +33,11 @@ Designed a mechanically adjustable Z-stage and in-vacuum camera mounting system 
 ### Aztec Baja: Subsystem Contribution
 Contributed to the design and fabrication of mechanical components for an off-road Baja vehicle as part of a multidisciplinary student team.
 
- [**Aztec Baja Dynamometer Custom Coupling**](https://github.com/tmpuente133-EIT/Aztec-Baja-Dynamometer-Coupling/blob/main/README.md)
+ [**Aztec Baja Dynamometer Custom Coupling**](https://github.com/tmpuente133/Aztec-Baja-Dynamometer-Coupling)
 
 ---
 
-### Robot Modeling & Control: Suplementary Project 
+### Robot Modeling & Control: Suphplementary Project 
 Independent robotics project completed as supplemental coursework to explore mechanical and system-level design concepts.
 
  [**Autonomous Pick-and-Place Robot**](https://github.com/tmpuente133-EIT/MATLAB-Pick-And-Place-Robot)
