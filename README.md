@@ -37,7 +37,7 @@ Contributed to the design and fabrication of mechanical components for an off-ro
 
 ---
 
-### Robot Modeling & Control: Suphplementary Project 
+### Robot Modeling & Control: Supplementary Project 
 Independent robotics project completed as supplemental coursework to explore mechanical and system-level design concepts.
 
  [**Autonomous Pick-and-Place Robot**](https://github.com/tmpuente133-EIT/MATLAB-Pick-And-Place-Robot)
